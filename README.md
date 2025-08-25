@@ -2676,6 +2676,7 @@ A GitHub conflict is when people make changes to the same area or line in a file
   - [Swapnil Shekhar](https://github.com/Swapnil-programmer7)
   - [Swaroop Anegundi](https://github.com/swaroop-2021)
   - [Swastik Patel](https://github.com/mrswastik-robot)
+  - [Syaiful Yudha Platoteles](https://github.com/Platotel3s)
   - [Syed Sibteali Baqar](https://github.com/sibteali786)
   - [syedareehaquasar](https://github.com/syedareehaquasar)
   - [syfulla](https://github.com/syfulla)
